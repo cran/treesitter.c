@@ -1,0 +1,15 @@
+67ed925c7549ddf2b0eeba80c8006fc4 *DESCRIPTION
+570e320ba4b0a8b25da0cf95a63e2503 *NAMESPACE
+d63902443f277a79ef5671ffe500e939 *R/abi.R
+a58a0604ecdd7fed29496d73bc22422b *R/import-standalone-language.R
+c559f7ef50b1cb8f8ac8fd8af437a876 *R/language.R
+3d2a2ade56b339a5593451db0a26dd29 *R/zzz.R
+73f0fd8899995591b59fc4c71c9ba702 *README.md
+ae02b07bb23270fab0f612375fb2637a *man/language.Rd
+47d451c4529aa8253b9c11a33bdf03fe *man/treesitter.c-package.Rd
+fddbc68fd42a45b86c50cb8d5ace101d *src/init.c
+06542e8ca8865439ea8802267c8c0a2a *src/language.c
+63b1aab5ce4d36bd1baf6e864f140205 *src/parser.c
+19bf586d1d1c86c116f8442f3b7502e4 *src/tree_sitter/parser.h
+3f40f4af72269ef4fabda6fee7b1f0c8 *tests/testthat.R
+5fca402f010463b61dfec59ddf1657d7 *tests/testthat/test-language.R
